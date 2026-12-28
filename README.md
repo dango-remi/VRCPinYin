@@ -1,3 +1,40 @@
+> **⚠️ 本仓库已停止开发，请移步使用功能更完善的替代项目：[VRCMuteHelper](https://github.com/Remilia-Scarlet/VRCMuteHelper)**（[前往 Releases 下载](https://github.com/Remilia-Scarlet/VRCMuteHelper/releases)）
+>
+> 原计划在 VRCPinYin 中实现的 VR 中文输入法（TSF）、SteamVR Overlay、OSC 发送与语音转文字等功能，现已在 **VRCMuteHelper** 中完整落地并持续维护。
+>
+> ## 关于 VRCMuteHelper
+>
+> - **VR 内置虚拟键盘，直连 Windows 原生输入法**：在 Speak 悬浮窗中点按「键盘」即可展开内置可折叠虚拟键盘，直接桥接系统输入法（微软拼音、日语 / 韩语输入法等，支持 TSF UILess 候选词条、翻页与符号层），手柄点按和坐姿实体键盘都能用。
+> - **语音 + 打字混输发 Chatbox**：支持直接在框内点选光标修改、补字或插入语音，默认确认无误后通过 OSC 发送到 VRChat 头顶聊天框；也支持开启「自动发送」实现说完即发。
+> - **顺带翻译成外语（英 / 日 / 韩）**：打字或说话时可实时预览译文，支持连同中文原文一起发出，或仅发送译文到头顶气泡，方便逛外语房。
+> - **VR / 桌面双模式自动切换**：开了 SteamVR 自动进入 VR 空间悬浮窗（支持世界固定 / 头显跟随、SteamVR 绑键唤起），没开则自动切为桌面半透明置顶悬浮窗（支持鼠标穿透与全局快捷键）。
+> - **极度轻量，零占用负担**：Rust + Slint 原生单文件绿色运行，纯 CPU 按需渲染，告别高内存与显存开销，不拖低 VRChat 帧数。
+> - **支持本地离线模型**：除在线服务商（阿里百炼、DeepSeek、OpenAI 兼容接口等）外，也支持一键下载本地离线语音识别与翻译模型（免 API Key、零费用）。
+>
+> **VR 模式**
+>
+> <p align="center">
+>   <img src="docs/vr.gif" alt="VRCMuteHelper VR 模式实机效果演示" width="720" />
+> </p>
+>
+> **桌面模式**
+>
+> <p align="center">
+>   <img src="docs/pc.gif" alt="VRCMuteHelper 桌面模式实机效果演示" width="720" />
+> </p>
+>
+> **听别人说话出实时字幕（Translate 悬浮窗）**
+>
+> 除无言势打字与说话转文字外，VRCMuteHelper 还支持实时捕获 VRChat 房间内其他玩家的语音，输出双语对照字幕并区分多人说话人（VR / 桌面模式通用）：
+>
+> <p align="center">
+>   <img src="docs/translate_window.png" alt="VRCMuteHelper Translate 实时字幕翻译悬浮窗" width="720" />
+> </p>
+
+---
+
+> 以下是 **VRCPinYin** 的原始项目说明与历史设计文档（已停止开发，仅作记录）。
+
 # VRCPinYin
 
 一个为 VRChat 设计的 SteamVR Overlay 中文输入法工具。
